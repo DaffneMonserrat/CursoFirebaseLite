@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "699500957250",
+    "firebase_url": "https://cursofirebaselite-90305-default-rtdb.firebaseio.com",
+    "project_id": "cursofirebaselite-90305",
+    "storage_bucket": "cursofirebaselite-90305.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699500957250:android:c63471f299b972025267db",
+        "android_client_info": {
+          "package_name": "com.example.cursofirebaselite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1D6K4DfVf6Cxy--7wJkbkCpaHYgRyKlA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
